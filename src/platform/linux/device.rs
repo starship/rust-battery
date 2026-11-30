@@ -23,13 +23,8 @@ pub struct SysFsDevice {
 impl SysFsDevice {
     pub fn is_system_battery<T: AsRef<Path>>(path: T) -> Result<bool> {
         let path = path.as_ref();
-        if fs::type_(path.join("type"))? == Type::Battery
-            && fs::scope(path.join("scope"))? == Scope::System
-        {
-            return Ok(true);
-        }
-
-        Ok(false)
+        Ok(fs::type_(path.join("type"))? == Type::Battery
+            && fs::scope(path.join("scope"))? == Scope::System)
     }
 
     pub fn try_from(root: PathBuf) -> Result<SysFsDevice> {
