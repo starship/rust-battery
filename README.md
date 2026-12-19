@@ -39,6 +39,7 @@ as a typed values, recalculated as necessary to be returned as a [SI measurement
 - FreeBSD
 - DragonFlyBSD
 - NetBSD
+- OpenBSD
 
 Do note that iOS implementation uses IOKit bindings, your application
 might be automatically rejected by Apple based on that fact. Use it on your own risk.
@@ -86,7 +87,7 @@ send me a message and I'll add your project here!
 
 [`starship`](https://github.com/starship/starship) is a Rust port of the minimalistic, powerful,
 and extremely customizable prompt Spaceship ZSH.\
-It is using the `battery` crate to show the the current battery level and status in a shell prompt.
+It is using the `battery` crate to show the current battery level and status in a shell prompt.
 
 Here is what [@matchai](https://github.com/matchai) says:
 
