@@ -40,6 +40,10 @@ as a typed values, recalculated as necessary to be returned as a [SI measurement
 - DragonFlyBSD
 - NetBSD
 
+On other platforms, including WebAssembly, the crate compiles and
+`Manager::new()` returns an error with an underlying I/O error of kind
+`std::io::ErrorKind::Unsupported`.
+
 Do note that iOS implementation uses IOKit bindings, your application
 might be automatically rejected by Apple based on that fact. Use it on your own risk.
 
