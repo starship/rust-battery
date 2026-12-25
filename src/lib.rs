@@ -11,6 +11,7 @@
 //! * FreeBSD
 //! * DragonFlyBSD
 //! * NetBSD
+//! * OpenBSD
 //!
 //! ## Examples
 //!
