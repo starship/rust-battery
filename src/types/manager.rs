@@ -29,6 +29,9 @@ pub struct Manager {
 
 impl Manager {
     /// Creates new manager value.
+    ///
+    /// On unsupported platforms, the error source is a [`std::io::Error`]
+    /// with kind [`std::io::ErrorKind::Unsupported`].
     pub fn new() -> Result<Manager> {
         let inner = PlatformManager::new()?;
 

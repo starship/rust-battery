@@ -86,6 +86,8 @@ use num_traits::ToPrimitive;
 // in the most editors, and since there are a lot of different measurement units used,
 // I think it is a nice idea to highlight conversions, just to be sure proper units are used.
 
+// Only platform backends using the conversion macros need this trait.
+#[allow(dead_code)]
 pub(crate) trait IntoQuantity<T>
 where
     T: ToPrimitive,
