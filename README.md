@@ -14,13 +14,9 @@
 - [Supported platforms](#supported-platforms)
 - [Install](#install)
 - [Examples](#examples)
-- [FFI bindings](#ffi-bindings)
 - [Users](#users)
-- [License](#license)
-- [Donations](#donations)
-- [Contributors](#contributors)
-- [Backers](#backers)
-- [Sponsors](#sponsors)
+- [starship](#starship)
+- [LICENSE](LICENSE)
 
 ## Overview
 
